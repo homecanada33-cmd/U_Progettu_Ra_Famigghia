@@ -1,0 +1,11 @@
+/* Stili per l'header */
+header {
+  background-color: black;
+}
+
+.title-main {
+  display: flex;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}

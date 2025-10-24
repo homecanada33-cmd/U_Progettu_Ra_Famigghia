@@ -1,0 +1,9 @@
+/* Reset e stili base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: inherit;
+  text-decoration: none;
+  font-family: "BBH Sans Bartle", sans-serif;
+}
